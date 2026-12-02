@@ -30,9 +30,50 @@ Dashboard en Power BI sobre el turismo en Canarias con datos oficiales del ISTAC
 
 &#x20;
 
-* \*\*gasto\_turístico.xlsx\*\*: Gasto del turismo en Canarias. Pendiente de analizar.
+* \*\*gasto\_turistico.xlsx\*\*: Gasto del turismo en Canarias. Pendiente de analizar.
+
+
+
+
+
+\## Limpieza de Datos
+
+1. Se han eliminado tanto las filas superiores y inferiores que tenían datos que no hacían falta.
+
+2\. Se ha transpuesto la tabla , de filas a columnas y viceversa.
+
+3\. Se ha hecho un rellenado hacia abajo en la columna lugar de residencia para completar las celdas.
+
+4\. Se ha combinado las columnas de  lugar de residencia con el tipo de turista.
+
+5\. Usamos la primera fila como encabezados.
+
+6\. Se le cambia el nombre a los columnas, Isla, Mes y Medida.
+
+7\. Dinamización anulada de otras columnas.
+
+8\. Se ha vuelto a dividir las columnas combinadas.
+
+9\. Se cambia las celdas en blanco por null para poder hacer un relleno hacia abajo.
+
+10\. Se hace los rellenos hacia abajo de las columnas Isla y de Mes.
+
+11\. Se convierte la columna Mes a tipo fecha.
+
+12\. Se ha creado una columna con los años para facilitar el filtrado.
+
+
+
+
+
+\## Notas y limitaciones de los datos
+
+* Hay 2909 celdas vacías en el origen, que al convertirse en filas desaparecen.
+* 2026 solo llega hasta septiembre, así que no es comparable con los años completos.
 
 
 
 Fuente: Instituto Canario de Estadística (ISTAC).
+
+
 

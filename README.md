@@ -62,7 +62,15 @@ Dashboard en Power BI sobre el turismo en Canarias con datos oficiales del ISTAC
 
 12\. Se ha creado una columna con los años para facilitar el filtrado.
 
+13\. Se realiza filtro en la columna medidas de turistas y variación anual para quedarnos solo con las dos medidas en personas y descartar las otras tres, que eran porcentajes o variaciones mensuales.
 
+15\. Se aplica filtro en la columna tipo de turista y se deja solo turista ya que es la suma de turistas principales y secundarios.
+
+16\. Se crea una columna adicional con diferentes tipo de niveles. 
+
+17\. Se le cambia el nombre a la columna adicional (Tipo de origen) 
+
+18\. Se elimina la columna tipo de turista ya que todos sus datos después del filtrado eran el mismo (Turista)
 
 
 
@@ -70,10 +78,11 @@ Dashboard en Power BI sobre el turismo en Canarias con datos oficiales del ISTAC
 
 * Hay 2909 celdas vacías en el origen, que al convertirse en filas desaparecen.
 * 2026 solo llega hasta septiembre, así que no es comparable con los años completos.
+* Se usa el tipo turista para contar las llegadas a cada isla. No se deben sumar las islas entre sí para sacar el total de Canarias, porque quien visita dos islas cuenta en las dos.
+
+&#x20;
 
 
 
 Fuente: Instituto Canario de Estadística (ISTAC).
-
-
 

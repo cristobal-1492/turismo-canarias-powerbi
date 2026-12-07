@@ -14,9 +14,9 @@ Dashboard en Power BI sobre el turismo en Canarias con datos oficiales del ISTAC
 
 1. ¿Cuál es la isla que más llegadas tiene en 2025, cuál es el país que más aporta esas llegadas?
 
-&#x20;   Resultados y conclusiones 
+&#x20;   Resultados y conclusiones
 
-&#x20;  
+&#x20;
 
 
 
@@ -90,11 +90,17 @@ Dashboard en Power BI sobre el turismo en Canarias con datos oficiales del ISTAC
 
 
 
-\## Resultados y conclusiones 
+\## Resultados y conclusiones
 
 
 
 * La isla que más llegadas tiene en el año 2025 es Tenerife con 7.561.659 y el país que más aporta a Tenerife es Reino Unido con 2.768.035.Para la isla con más llegada uno el filtro de Total de origen, y para el país uso el de tipo de origen Países. Y los dos con la medida Turista.
+
+
+
+
+
+* La variación en la isla de Gran Canaria en el año 2022 es de 2.078.535 aumento de personas con  diferencia a 2021, en el año 2023 es de 472.628 aumento de personas con  diferencia a  2022 y en 2024 es de 375.528 aumento personas con diferencia a 2023. Vemos que en 2022  el aumento es mucho mayor porque en 2021 estaban las restricciones por el covid 19 y 2023 y 2024 el aumento es menor , las llegadas siguen creciendo pero más despacio. Se han usado 3 filtros de pagina que son isla para Gran Canaria, medida para Turistas. Variación anual y tipo de origen para Total y por ultimo un segmentador de los años para poder seleccionar los años correspondientes. 
 
 &#x20;
 
